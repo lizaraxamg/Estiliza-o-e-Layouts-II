@@ -1,0 +1,48 @@
+/*
+ * DESIGN SYSTEM: css/_variables.css
+ * Variáveis CSS Customizadas (Design Tokens) - Requisitos
+ */
+:root {
+    /* =================================================================
+     * PALETA DE CORES (Requisito: Mínimo 8 cores: primárias, secundárias, neutras, feedback)
+     * ================================================================= */
+    --cor-primaria-base: #007bff;   /* Azul principal */
+    --cor-primaria-clara: #0056b3;  /* Para hover */
+    
+    --cor-secundaria-base: #28a745; /* Verde de acento */
+    --cor-secundaria-clara: #1e7e34;
+    
+    --cor-fundo-escuro: #343a40;    /* Fundo de rodapé/header */
+    --cor-fundo-claro: #f8f9fa;     /* Fundo de seções */
+    --cor-texto-principal: #212529; /* Preto para texto */
+    --cor-texto-inverso: #ffffff;   /* Branco */
+    
+    /* Cores de Feedback */
+    --cor-sucesso: #28a745; 
+    --cor-erro: #dc3545;    
+    --cor-borda-padrao: #dee2e6;
+    
+    /* =================================================================
+     * TIPOGRAFIA (Requisito: Mínimo 5 tamanhos)
+     * ================================================================= */
+    --fonte-familia: 'Arial', sans-serif;
+    --fonte-display: 3rem;    /* 48px */
+    --fonte-h1: 2rem;         /* 32px */
+    --fonte-h2: 1.5rem;       /* 24px */
+    --fonte-corpo: 1rem;      /* 16px (Padrão) */
+    --fonte-pequena: 0.875rem;/* 14px */
+
+    /* =================================================================
+     * ESPAÇAMENTO MODULAR (Requisito: 8px, 16px, 24px, 32px, 48px, 64px)
+     * ================================================================= */
+    --espaco-xs: 0.5rem;    /* 8px */
+    --espaco-sm: 1rem;      /* 16px */
+    --espaco-md: 1.5rem;    /* 24px */
+    --espaco-lg: 2rem;      /* 32px */
+    --espaco-xl: 3rem;      /* 48px */
+    --espaco-xxl: 4rem;     /* 64px */
+    
+    /* Outras variáveis */
+    --borda-arredondada: 0.25rem;
+    --transicao-padrao: 0.3s ease;
+}

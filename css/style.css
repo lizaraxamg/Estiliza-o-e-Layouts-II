@@ -1,0 +1,22 @@
+/*
+ * ARQUIVO PRINCIPAL: css/style.css
+ * Monta o CSS final importando todos os módulos (prefixos garantem a ordem)
+ */
+
+/* 1. VARIÁVEIS / DESIGN SYSTEM */
+@import url('01-variables.css');
+
+/* 2. BASE & RESET */
+@import url('02-base.css');
+
+/* 3. LAYOUT (Estrutura principal e Grid) */
+@import url('03-layout.css');
+
+/* 4. NAVEGAÇÃO */
+@import url('04-navigation.css');
+
+/* 5. COMPONENTES (Botões, Cards, Formulários) */
+@import url('05-components.css');
+
+/* 6. RESPONSIVIDADE (MEDIA QUERIES - SEMPRE POR ÚLTIMO!) */
+@import url('06-responsive.css');

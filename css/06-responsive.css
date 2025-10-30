@@ -1,0 +1,117 @@
+/*
+ * RESPONSIVIDADE: css/_responsive.css
+ * Media Queries e Breakpoints (Requisito: Mínimo 5 Breakpoints)
+ */
+
+/* -----------------------------------------------------------------
+ * BREAKPOINT 1: MINI-TABLET (Min-width: 480px)
+ * ----------------------------------------------------------------- */
+@media (min-width: 480px) {
+    /* Ajusta o Flexbox: Botões lado a lado */
+    .button-group {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+/* -----------------------------------------------------------------
+ * BREAKPOINT 2: TABLET (Min-width: 768px)
+ * ----------------------------------------------------------------- */
+@media (min-width: 768px) {
+    /* Layout: Grid de 2 colunas para Cards */
+    .card-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* -----------------------------------------------------------------
+ * BREAKPOINT 3: LAPTOP/DESKTOP PADRÃO (Min-width: 992px)
+ * IMPLEMENTAÇÃO PRINCIPAL DO LAYOUT E NAVEGAÇÃO DESKTOP
+ * ----------------------------------------------------------------- */
+@media (min-width: 992px) {
+    
+    /* Navegação Desktop (Requisito) */
+    .menu-toggle {
+        display: none; /* Oculta o hambúrguer */
+    }
+    .main-nav {
+        display: block; /* Exibe o menu principal */
+        width: auto;
+        margin-top: 0;
+    }
+    .nav-list {
+        flex-direction: row; /* Itens lado a lado com Flexbox */
+    }
+    .nav-item a {
+        padding: 0.5rem 1rem;
+    }
+
+    /* Dropdown no Desktop */
+    .dropdown-menu {
+        position: absolute;
+        top: 100%; 
+        min-width: 180px;
+        background-color: var(--cor-fundo-escuro);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        padding: 0;
+    }
+    .dropdown-menu a {
+        padding: 0.5rem;
+    }
+
+    /* Layout: Grid de 3 colunas para Cards */
+    .card-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    /* Layout: Estrutura Contato em 2 colunas (Requisito: Grid Layout) */
+    .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.5fr; /* Info (1) e Formulário (1.5) */
+        gap: var(--espaco-xl);
+        align-items: start;
+    }
+}
+
+/* -----------------------------------------------------------------
+ * BREAKPOINT 4: DESKTOP GRANDE (Min-width: 1200px)
+ * Implementa o Sistema de Grid de 12 Colunas (Requisito)
+ * ----------------------------------------------------------------- */
+@media (min-width: 1200px) {
+    
+    /* Grid de 4 colunas para Cards */
+    .card-list {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    /* Exemplo: Usando o sistema de 12 colunas em uma seção */
+    .projects-section .container {
+        /* Define a grade principal de 12 colunas */
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: var(--espaco-md);
+    }
+    
+    .projects-section h2 {
+        /* Título ocupando 12 colunas */
+        grid-column: span 12;
+    }
+    
+    .card-list {
+        /* A lista de cards ocupa as 12 colunas, mas usa seu próprio grid interno */
+        grid-column: span 12;
+    }
+}
+
+/* -----------------------------------------------------------------
+ * BREAKPOINT 5: TELAS ULTRA WIDE (Min-width: 1400px)
+ * ----------------------------------------------------------------- */
+@media (min-width: 1400px) {
+    :root {
+        --fonte-display: 4rem;
+    }
+    section {
+        padding-top: var(--espaco-xxl); 
+        padding-bottom: var(--espaco-xxl); 
+    }
+}

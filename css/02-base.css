@@ -1,0 +1,45 @@
+/*
+ * BASE: css/_base.css
+ * Reset e estilos padrão de elementos
+ */
+
+/* CSS Reset (box-sizing para melhor controle de layout) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+html {
+    font-size: 16px; 
+    scroll-behavior: smooth; 
+}
+
+body {
+    font-family: var(--fonte-familia);
+    color: var(--cor-texto-principal);
+    background-color: var(--cor-texto-inverso); 
+    line-height: 1.6;
+}
+
+/* Tipografia Base (Usando variáveis) */
+h1, h2, h3 {
+    line-height: 1.2;
+    margin-bottom: var(--espaco-sm);
+}
+h1 { font-size: var(--fonte-h1); }
+h2 { font-size: var(--fonte-h2); }
+.display-title { font-size: var(--fonte-display); } 
+
+/* Links */
+a {
+    color: var(--cor-primaria-base);
+    text-decoration: none;
+    transition: color var(--transicao-padrao);
+}
+a:hover {
+    color: var(--cor-primaria-clara);
+}
+
+/* Listas */
+ul { list-style: none; }

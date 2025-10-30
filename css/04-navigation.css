@@ -1,0 +1,104 @@
+/*
+ * NAVEGAÇÃO: css/_navigation.css
+ * Menu Principal, Dropdown e Menu Hambúrguer (Requisitos)
+ */
+
+.main-header {
+    background-color: var(--cor-fundo-escuro); 
+    color: var(--cor-texto-inverso);
+    padding: var(--espaco-sm) 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+}
+
+/* Flexbox para o conteúdo do header (logo e botão hambúrguer no mobile) */
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: var(--fonte-h2);
+    font-weight: bold;
+    color: var(--cor-texto-inverso);
+}
+
+/* =======================================
+ * MENU PRINCIPAL (PADRÃO MOBILE)
+ * ======================================= */
+.main-nav {
+    /* Oculto por padrão, visível com JS ou media query */
+    display: none; 
+    width: 100%;
+    margin-top: var(--espaco-sm);
+}
+
+.main-nav.is-open { /* Classe que seria alternada por JS */
+    display: block;
+}
+
+.nav-list {
+    display: flex;
+    flex-direction: column; 
+}
+
+.nav-item a {
+    display: block;
+    padding: var(--espaco-xs) 0;
+    color: var(--cor-texto-inverso);
+    transition: background-color var(--transicao-padrao);
+}
+.nav-item a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* =======================================
+ * DROPDOWN (Requisito)
+ * ======================================= */
+.has-dropdown {
+    position: relative; 
+}
+.dropdown-menu {
+    display: none;
+    padding-left: var(--espaco-sm); 
+}
+/* Em Mobile, simplesmente mostra o submenu */
+.has-dropdown:hover > .dropdown-menu { 
+    display: block;
+}
+.dropdown-menu a {
+    font-size: var(--fonte-pequena);
+    padding: 0.5rem 0.5rem 0.5rem 0;
+}
+
+/* =======================================
+ * MENU HAMBÚRGUER (Requisito)
+ * Será ocultado em desktop no _responsive.css
+ * ======================================= */
+.menu-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+.hamburger {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--cor-texto-inverso);
+    position: relative;
+    transition: all var(--transicao-padrao);
+}
+.hamburger::before,
+.hamburger::after {
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 3px;
+    background-color: var(--cor-texto-inverso);
+    transition: all var(--transicao-padrao);
+}
+.hamburger::before { transform: translateY(-8px); }
+.hamburger::after { transform: translateY(8px); }

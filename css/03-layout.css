@@ -1,0 +1,56 @@
+/*
+ * LAYOUT: css/_layout.css
+ * Estrutura Geral, Containers, Seções e CSS Grid de 12 Colunas
+ */
+
+/* Container Centralizado */
+.container {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--espaco-sm);  /* 16px */
+    padding-right: var(--espaco-sm); 
+}
+
+/* Espaçamento vertical das Seções */
+section {
+    padding-top: var(--espaco-xl); 
+    padding-bottom: var(--espaco-xl); 
+}
+
+/* Estilo para a seção Hero */
+.hero-section {
+    background-color: var(--cor-fundo-claro);
+    text-align: center;
+}
+.hero-content {
+    padding-top: var(--espaco-xxl); 
+    padding-bottom: var(--espaco-xxl); 
+}
+
+/* Rodapé */
+.main-footer {
+    padding: var(--espaco-md) 0;
+    background-color: var(--cor-fundo-escuro); 
+    color: var(--cor-texto-inverso);
+    text-align: center;
+}
+
+/* =======================================
+ * BASE PARA LAYOUTS (Requisito: Grid e Flexbox)
+ * ======================================= */
+/* Container Flexbox para Botões (Mobile: empilhados) */
+.button-group {
+    display: flex;
+    gap: var(--espaco-sm);
+    flex-direction: column; 
+    align-items: center;
+    margin-top: var(--espaco-lg);
+}
+
+/* Container para Grid de Cards (Mobile First: 1 coluna) */
+.grid-container {
+    display: grid;
+    gap: var(--espaco-md); 
+    grid-template-columns: 1fr; 
+}
